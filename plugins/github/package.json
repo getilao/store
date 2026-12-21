@@ -1,0 +1,15 @@
+{
+  "name": "ilao-plugin-github",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ilao-dev",
+    "types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ilao/api": "0.2.0"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
+}
