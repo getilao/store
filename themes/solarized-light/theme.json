@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/theme.schema.json",
+  "name": "Solarized Light",
+  "description": "Warm paper with cool, muted text.",
+  "author": "eligibilityy",
+  "license": "MIT",
+  "appearance": "light",
+  "backdrop": "solid",
+  "colors": {
+    "backdrop": "#fdf6e3",
+    "background": "#fdf6e3",
+    "surface": "#eee8d5",
+    "bar": "#eee8d5",
+    "text": "#073642",
+    "textSecondary": "#586e75",
+    "accent": "#268bd2",
+    "danger": "#dc322f",
+    "selection": "#eee8d5",
+    "border": "#eee8d5",
+    "keyCap": "#eee8d5",
+    "shadow": "rgba(0, 0, 0, 0.18)"
+  }
+}

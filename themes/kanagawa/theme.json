@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/theme.schema.json",
+  "name": "Kanagawa",
+  "description": "Ink blues and warm paper text, after Hokusai's wave.",
+  "author": "eligibilityy",
+  "license": "MIT",
+  "appearance": "dark",
+  "backdrop": "solid",
+  "colors": {
+    "backdrop": "#1f1f28",
+    "background": "#1f1f28",
+    "surface": "#2a2a37",
+    "bar": "#16161d",
+    "text": "#dcd7ba",
+    "textSecondary": "#c8c093",
+    "accent": "#7e9cd8",
+    "danger": "#e46876",
+    "selection": "#363646",
+    "border": "#363646",
+    "keyCap": "#363646",
+    "shadow": "rgba(0, 0, 0, 0.5)"
+  }
+}

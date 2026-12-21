@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/theme.schema.json",
+  "name": "Dracula",
+  "description": "Dark, with bright purple and pink.",
+  "author": "eligibilityy",
+  "license": "MIT",
+  "appearance": "dark",
+  "backdrop": "solid",
+  "colors": {
+    "backdrop": "#282a36",
+    "background": "#282a36",
+    "surface": "#343746",
+    "bar": "#21222c",
+    "text": "#f8f8f2",
+    "textSecondary": "#a9b0cf",
+    "accent": "#bd93f9",
+    "danger": "#ff5555",
+    "selection": "#44475a",
+    "border": "#44475a",
+    "keyCap": "#44475a",
+    "shadow": "rgba(0, 0, 0, 0.5)"
+  }
+}
